@@ -1,0 +1,94 @@
+# =====================================================
+# Student Tracking System - Git Ignore File
+# =====================================================
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Environment Variables
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Operating System
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Build and Distribution
+dist/
+build/
+out/
+*.map
+
+# Testing
+coverage/
+.nyc_output/
+test-results/
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+
+# Database
+*.sql.backup
+*.db
+*.sqlite
+*.sqlite3
+
+# Documentation (if auto-generated)
+docs/generated/
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.nfs*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Project Specific
+uploads/
+backups/
+*.bak
+
+
